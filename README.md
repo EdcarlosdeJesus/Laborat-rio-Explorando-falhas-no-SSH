@@ -32,7 +32,9 @@ Once Metasploit has started, we will use the `search ssh_login` command to locat
 
 
 ---
-➡️ With the session open, it is possible to navigate within the target system. As shown in the image below, the target IP is displayed, along with the paths that can be accessed within the compromised machine. <img src="https://github.com/user-attachments/assets/8bb8343b-918e-4a0b-8af2-5b9bedd4e33e" width="400"/>
+➡️ With the session open, it is possible to navigate within the target system. As shown in the image below, the target IP is displayed, along with the paths that can be accessed within the compromised machine. 
+
+<img src="https://github.com/user-attachments/assets/8bb8343b-918e-4a0b-8af2-5b9bedd4e33e" width="400"/>
 
 
 <img src="https://github.com/user-attachments/assets/9d10e6ae-20c9-4a7b-93e3-2407212f07f3" width="400"/>
