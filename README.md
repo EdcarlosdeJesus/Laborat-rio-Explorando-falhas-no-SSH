@@ -1,24 +1,24 @@
-# Laborat-rio-Explorando-falhas-no-SSH
+# Laboratory: Exploring SSH Vulnerabilities
 
- 
-### Ferramentas  :hammer_and_wrench:
+
+### Tools :hammer_and_wrench:
 
 - Kali Linux :desktop_computer:
-- metasploit :space_invader:
+- Metasploit :space_invader:
 - SSH
 
-➡️ Para iniciar nosso ataque iremos usar o comando ```msconsole``` no kali para entrar no metasploit
+➡️ To begin our attack, we will use the `msfconsole` command in Kali to launch Metasploit.
 
-Logo após inicializar nosso metasploit usaremos o comando ```search ssh_login``` para entrar no ssh que desejamos.
+Once Metasploit has started, we will use the `search ssh_login` command to locate the appropriate SSH module.
 
 ![image](https://github.com/user-attachments/assets/57d973c5-c81b-4e35-b573-6402abd5589e)
 
-➡️ Utilizaremos o primeiro , precisamos de dois arquivos de usuario e senha.
+➡️ We will use the first option; this requires files containing usernames and passwords.
 
-➡️ Para realizar o comando apenas digitamos o ```use auxiliary/scanner/ssh/ssh_login```.
+➡️ To select this module, simply enter `use auxiliary/scanner/ssh/ssh_login`.
 
 ---
-➡️Foi preciso de uma wordlist para que ele possa fazer o teste de força bruta, por essa razão foi criada uma pequena lista apenas para tal função.
+➡️ A wordlist was required to perform a brute-force test; therefore, a small list was created specifically for this purpose.
 
 <img src="https://github.com/user-attachments/assets/31ea8c6d-b807-4443-8d8a-de4657784ed6" width="400"/>
 
@@ -26,21 +26,13 @@ Logo após inicializar nosso metasploit usaremos o comando ```search ssh_login``
 ---
 
 
-➡️ Foi realizado o caminho da wordlist e do ip alvo e dessa forma ele abriu uma seção para que eu me comunicasse com servidor remoto.
+➡️ After specifying the path to the wordlist and the target IP address, a session was established, allowing communication with the remote server.
 
 ![image](https://github.com/user-attachments/assets/7ad93dbe-1e54-4f15-9d21-acafca9056e3)
 
 
 ---
-➡️ Com a seção aberta, será possivel caminhar por dentro do alvo, como mostra a figura a baixo o ip do alvo como os caminhos que pode pecorrer dentro da máquina atacada.
-
-<img src="https://github.com/user-attachments/assets/8bb8343b-918e-4a0b-8af2-5b9bedd4e33e" width="400"/>
+➡️ With the session open, it is possible to navigate within the target system. As shown in the image below, the target IP is displayed, along with the paths that can be accessed within the compromised machine. <img src="https://github.com/user-attachments/assets/8bb8343b-918e-4a0b-8af2-5b9bedd4e33e" width="400"/>
 
 
 <img src="https://github.com/user-attachments/assets/9d10e6ae-20c9-4a7b-93e3-2407212f07f3" width="400"/>
-
-
-
-
-
-
